@@ -97,3 +97,4 @@ retrieved_at_utc,source_type,league,team_or_player,headline_or_status,url,confid
 2026-12-23T19:58:28.760332+00:00,API,NFL,,No update: configure ODDS_API_KEY to load the NFL slate.,https://the-odds-api.com/,API source,no
 2026-12-24T19:59:39.814250+00:00,API,NFL,,Loaded 1 NFL events; enter injury and factor values before use.,https://the-odds-api.com/,API source,no
 2026-12-25T19:51:56.160953+00:00,API,NFL,,Loaded 3 NFL events; enter injury and factor values before use.,https://the-odds-api.com/,API source,no
+2026-12-26T18:53:18.774473+00:00,API,NFL,,Loaded 2 NFL events; enter injury and factor values before use.,https://the-odds-api.com/,API source,no
